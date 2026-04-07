@@ -1,0 +1,44 @@
+{
+  "model_type": "upernet",
+  "model_name": "openmmlab/upernet-convnext-small",
+  "building": 0.9500000000000004,
+  "platform": 0.6300000000000002,
+  "aguada": 0.48000000000000015,
+  "val_iou_at_best_threshold": {
+    "building": 0.7191443526155734,
+    "platform": 0.6304740108272839,
+    "aguada": 0.3848793849625625
+  },
+  "search_details": {
+    "building": {
+      "coarse_best_threshold": 0.9000000000000002,
+      "coarse_best_iou": 0.7106389287055843,
+      "fine_search_range": [
+        0.82,
+        0.95
+      ],
+      "fine_best_threshold": 0.9500000000000004,
+      "fine_best_iou": 0.7191443526155734
+    },
+    "platform": {
+      "coarse_best_threshold": 0.6500000000000001,
+      "coarse_best_iou": 0.6302944459997633,
+      "fine_search_range": [
+        0.57,
+        0.73
+      ],
+      "fine_best_threshold": 0.6300000000000002,
+      "fine_best_iou": 0.6304740108272839
+    },
+    "aguada": {
+      "coarse_best_threshold": 0.5000000000000001,
+      "coarse_best_iou": 0.38481437078240166,
+      "fine_search_range": [
+        0.42,
+        0.58
+      ],
+      "fine_best_threshold": 0.48000000000000015,
+      "fine_best_iou": 0.3848793849625625
+    }
+  }
+}

@@ -1,0 +1,33 @@
+[project]
+name = "chactun-segformer"
+version = "0.1.0"
+description = "SegFormer-B2 training for Chactun LiDAR + CHM multi-label segmentation."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "albumentations==2.0.8",
+  "gradio>=5.25,<6",
+  "matplotlib>=3.10,<3.11",
+  "numpy>=2.2,<3",
+  "opencv-python-headless>=4.11,<5",
+  "rich>=14.0,<15",
+  "scikit-learn>=1.7,<1.8",
+  "tifffile>=2025.6.11,<2026",
+  "tqdm>=4.67,<5",
+  "transformers==5.5.0",
+  "torch>=2.7,<2.8",
+  "torchaudio>=2.7,<2.8",
+  "torchvision>=0.22,<0.23",
+  "timm>=1.0.26",
+  "segmentation-models-pytorch>=0.5.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+torchvision = [{ index = "pytorch-cu128" }]
+torchaudio = [{ index = "pytorch-cu128" }]

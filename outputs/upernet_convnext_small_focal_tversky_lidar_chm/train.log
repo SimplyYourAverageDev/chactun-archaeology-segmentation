@@ -1,0 +1,101 @@
+[2026-04-07 03:01:59] device=cuda
+[2026-04-07 03:01:59] amp_dtype=torch.bfloat16
+[2026-04-07 03:01:59] gpu_name=NVIDIA GeForce RTX 5090 capability=(12, 0) bf16_supported=True
+[2026-04-07 03:01:59] found_records=2094
+[2026-04-07 03:01:59] train=1588 val=177 test=329
+[2026-04-07 03:02:30] stats mean=[0.84825, 0.77774, 0.89544, 0.55437] std=[0.11198, 0.0715, 0.09269, 0.22056] chm_clip=(2.69000, 15.52000)
+[2026-04-07 03:02:30] class_balance positive_fraction=[0.016789, 0.021113, 0.003134] pos_weight=[50.0, 46.365, 50.0]
+[2026-04-07 03:02:30] dataloaders train_steps=199 val_steps=23 test_steps=42 batch_size=8 grad_accum=1 log_every=100 prefetch_factor=6 persistent_workers=True
+[2026-04-07 03:02:51] train_step epoch=1/40 step=1/199 global_step=1 loss=2.05555 running_loss=2.05555 lr=0.0000001 step_time=7.82s epoch_eta=2137.8s alloc=1.00GB reserve=1.68GB max_alloc=8.87GB
+[2026-04-07 03:03:02] train_step epoch=1/40 step=100/199 global_step=100 loss=1.68164 running_loss=1.92847 lr=0.0000101 step_time=0.11s epoch_eta=21.4s alloc=1.00GB reserve=8.72GB max_alloc=8.87GB
+[2026-04-07 03:03:14] train_step epoch=1/40 step=199/199 global_step=199 loss=1.28689 running_loss=1.74170 lr=0.0000200 step_time=1.88s epoch_eta=0.0s alloc=0.97GB reserve=1.94GB max_alloc=8.87GB
+[2026-04-07 03:03:17] epoch_end epoch=1/40 train_loss=1.7417 val_loss=1.4023 building_iou=0.2521 platform_iou=0.1938 aguada_iou=0.0608 mean_iou=0.1689 epoch_time=36.9s elapsed=0.6m lr_end=0.0000200
+[2026-04-07 03:03:17] saved_best_checkpoint epoch=1 best_val_mean_iou=0.1689
+[2026-04-07 03:03:22] saved_visualizations dir=/root/chactun/outputs/upernet_convnext_small_focal_tversky_lidar_chm/visualization count=4
+[2026-04-07 03:03:23] train_step epoch=2/40 step=1/199 global_step=200 loss=1.41148 running_loss=1.41148 lr=0.0000201 step_time=0.22s epoch_eta=244.4s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:03:35] train_step epoch=2/40 step=100/199 global_step=299 loss=1.04681 running_loss=1.23094 lr=0.0000301 step_time=0.11s epoch_eta=12.5s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:03:45] train_step epoch=2/40 step=199/199 global_step=398 loss=0.90636 running_loss=1.11357 lr=0.0000400 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:03:47] epoch_end epoch=2/40 train_loss=1.1136 val_loss=0.9520 building_iou=0.4994 platform_iou=0.4941 aguada_iou=0.1973 mean_iou=0.3969 epoch_time=24.4s elapsed=1.1m lr_end=0.0000400
+[2026-04-07 03:03:47] saved_best_checkpoint epoch=2 best_val_mean_iou=0.3969
+[2026-04-07 03:03:51] saved_visualizations dir=/root/chactun/outputs/upernet_convnext_small_focal_tversky_lidar_chm/visualization count=4
+[2026-04-07 03:03:52] train_step epoch=3/40 step=1/199 global_step=399 loss=0.81313 running_loss=0.81313 lr=0.0000400 step_time=0.13s epoch_eta=161.5s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:04:03] train_step epoch=3/40 step=100/199 global_step=498 loss=0.91940 running_loss=0.83629 lr=0.0000400 step_time=0.11s epoch_eta=12.1s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:04:13] train_step epoch=3/40 step=199/199 global_step=597 loss=0.68946 running_loss=0.81402 lr=0.0000399 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:04:15] epoch_end epoch=3/40 train_loss=0.8140 val_loss=0.8563 building_iou=0.6074 platform_iou=0.5774 aguada_iou=0.2136 mean_iou=0.4661 epoch_time=24.3s elapsed=1.6m lr_end=0.0000399
+[2026-04-07 03:04:15] saved_best_checkpoint epoch=3 best_val_mean_iou=0.4661
+[2026-04-07 03:04:19] saved_visualizations dir=/root/chactun/outputs/upernet_convnext_small_focal_tversky_lidar_chm/visualization count=4
+[2026-04-07 03:04:20] train_step epoch=4/40 step=1/199 global_step=598 loss=0.68162 running_loss=0.68162 lr=0.0000399 step_time=0.14s epoch_eta=199.5s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:04:31] train_step epoch=4/40 step=100/199 global_step=697 loss=0.73139 running_loss=0.71028 lr=0.0000398 step_time=0.10s epoch_eta=12.2s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:04:42] train_step epoch=4/40 step=199/199 global_step=796 loss=0.48491 running_loss=0.71262 lr=0.0000397 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:04:43] epoch_end epoch=4/40 train_loss=0.7126 val_loss=0.8750 building_iou=0.5551 platform_iou=0.4999 aguada_iou=0.1450 mean_iou=0.4000 epoch_time=24.3s elapsed=2.1m lr_end=0.0000397
+[2026-04-07 03:04:43] no_improvement epoch=4 bad_epochs=1/6
+[2026-04-07 03:04:45] train_step epoch=5/40 step=1/199 global_step=797 loss=0.64736 running_loss=0.64736 lr=0.0000397 step_time=0.16s epoch_eta=232.0s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:04:56] train_step epoch=5/40 step=100/199 global_step=896 loss=0.60807 running_loss=0.67442 lr=0.0000396 step_time=0.11s epoch_eta=12.9s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:05:07] train_step epoch=5/40 step=199/199 global_step=995 loss=0.58188 running_loss=0.67211 lr=0.0000394 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:05:08] epoch_end epoch=5/40 train_loss=0.6721 val_loss=0.8618 building_iou=0.6176 platform_iou=0.4893 aguada_iou=0.1262 mean_iou=0.4110 epoch_time=25.0s elapsed=2.5m lr_end=0.0000394
+[2026-04-07 03:05:08] no_improvement epoch=5 bad_epochs=2/6
+[2026-04-07 03:05:09] train_step epoch=6/40 step=1/199 global_step=996 loss=0.67145 running_loss=0.67145 lr=0.0000394 step_time=0.16s epoch_eta=213.4s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:05:21] train_step epoch=6/40 step=100/199 global_step=1095 loss=0.68638 running_loss=0.62200 lr=0.0000392 step_time=0.10s epoch_eta=12.6s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:05:32] train_step epoch=6/40 step=199/199 global_step=1194 loss=0.66830 running_loss=0.64623 lr=0.0000389 step_time=0.07s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:05:33] epoch_end epoch=6/40 train_loss=0.6462 val_loss=0.8645 building_iou=0.6238 platform_iou=0.5525 aguada_iou=0.1260 mean_iou=0.4341 epoch_time=24.9s elapsed=2.9m lr_end=0.0000389
+[2026-04-07 03:05:33] no_improvement epoch=6 bad_epochs=3/6
+[2026-04-07 03:05:34] train_step epoch=7/40 step=1/199 global_step=1195 loss=0.57932 running_loss=0.57932 lr=0.0000389 step_time=0.17s epoch_eta=160.2s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:05:45] train_step epoch=7/40 step=100/199 global_step=1294 loss=0.61116 running_loss=0.61264 lr=0.0000386 step_time=0.10s epoch_eta=12.1s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:05:56] train_step epoch=7/40 step=199/199 global_step=1393 loss=0.64539 running_loss=0.62242 lr=0.0000383 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:05:57] epoch_end epoch=7/40 train_loss=0.6224 val_loss=0.8946 building_iou=0.6027 platform_iou=0.5899 aguada_iou=0.1431 mean_iou=0.4452 epoch_time=24.1s elapsed=3.3m lr_end=0.0000383
+[2026-04-07 03:05:57] no_improvement epoch=7 bad_epochs=4/6
+[2026-04-07 03:05:58] train_step epoch=8/40 step=1/199 global_step=1394 loss=0.59017 running_loss=0.59017 lr=0.0000383 step_time=0.15s epoch_eta=207.0s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:06:10] train_step epoch=8/40 step=100/199 global_step=1493 loss=0.62829 running_loss=0.61918 lr=0.0000380 step_time=0.11s epoch_eta=12.0s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:06:20] train_step epoch=8/40 step=199/199 global_step=1592 loss=0.55873 running_loss=0.61112 lr=0.0000376 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:06:22] epoch_end epoch=8/40 train_loss=0.6111 val_loss=0.7884 building_iou=0.6525 platform_iou=0.5247 aguada_iou=0.1956 mean_iou=0.4576 epoch_time=24.3s elapsed=3.7m lr_end=0.0000376
+[2026-04-07 03:06:22] no_improvement epoch=8 bad_epochs=5/6
+[2026-04-07 03:06:23] train_step epoch=9/40 step=1/199 global_step=1593 loss=0.61044 running_loss=0.61044 lr=0.0000376 step_time=0.14s epoch_eta=186.0s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:06:34] train_step epoch=9/40 step=100/199 global_step=1692 loss=0.56139 running_loss=0.57618 lr=0.0000372 step_time=0.10s epoch_eta=12.1s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:06:44] train_step epoch=9/40 step=199/199 global_step=1791 loss=0.54576 running_loss=0.59397 lr=0.0000367 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:06:46] epoch_end epoch=9/40 train_loss=0.5940 val_loss=0.6763 building_iou=0.6194 platform_iou=0.5418 aguada_iou=0.3536 mean_iou=0.5049 epoch_time=24.1s elapsed=4.1m lr_end=0.0000367
+[2026-04-07 03:06:46] saved_best_checkpoint epoch=9 best_val_mean_iou=0.5049
+[2026-04-07 03:06:50] saved_visualizations dir=/root/chactun/outputs/upernet_convnext_small_focal_tversky_lidar_chm/visualization count=4
+[2026-04-07 03:06:51] train_step epoch=10/40 step=1/199 global_step=1792 loss=0.66907 running_loss=0.66907 lr=0.0000367 step_time=0.17s epoch_eta=202.0s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:07:03] train_step epoch=10/40 step=100/199 global_step=1891 loss=0.54635 running_loss=0.58419 lr=0.0000363 step_time=0.11s epoch_eta=12.8s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:07:14] train_step epoch=10/40 step=199/199 global_step=1990 loss=0.79223 running_loss=0.57927 lr=0.0000358 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:07:15] epoch_end epoch=10/40 train_loss=0.5793 val_loss=0.8830 building_iou=0.6035 platform_iou=0.5337 aguada_iou=0.1275 mean_iou=0.4215 epoch_time=25.0s elapsed=4.6m lr_end=0.0000358
+[2026-04-07 03:07:15] no_improvement epoch=10 bad_epochs=1/6
+[2026-04-07 03:07:16] train_step epoch=11/40 step=1/199 global_step=1991 loss=0.66738 running_loss=0.66738 lr=0.0000358 step_time=0.14s epoch_eta=219.5s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:07:27] train_step epoch=11/40 step=100/199 global_step=2090 loss=0.43199 running_loss=0.54866 lr=0.0000353 step_time=0.10s epoch_eta=12.0s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:07:38] train_step epoch=11/40 step=199/199 global_step=2189 loss=0.68719 running_loss=0.56195 lr=0.0000347 step_time=0.07s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:07:40] epoch_end epoch=11/40 train_loss=0.5619 val_loss=0.7490 building_iou=0.6285 platform_iou=0.6299 aguada_iou=0.3850 mean_iou=0.5478 epoch_time=24.3s elapsed=5.0m lr_end=0.0000347
+[2026-04-07 03:07:40] saved_best_checkpoint epoch=11 best_val_mean_iou=0.5478
+[2026-04-07 03:07:44] saved_visualizations dir=/root/chactun/outputs/upernet_convnext_small_focal_tversky_lidar_chm/visualization count=4
+[2026-04-07 03:07:45] train_step epoch=12/40 step=1/199 global_step=2190 loss=0.48261 running_loss=0.48261 lr=0.0000347 step_time=0.12s epoch_eta=220.3s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:07:57] train_step epoch=12/40 step=100/199 global_step=2289 loss=0.60041 running_loss=0.57485 lr=0.0000341 step_time=0.10s epoch_eta=12.5s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:08:07] train_step epoch=12/40 step=199/199 global_step=2388 loss=0.58477 running_loss=0.56693 lr=0.0000335 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:08:08] epoch_end epoch=12/40 train_loss=0.5669 val_loss=0.8446 building_iou=0.5848 platform_iou=0.5583 aguada_iou=0.1505 mean_iou=0.4312 epoch_time=24.3s elapsed=5.5m lr_end=0.0000335
+[2026-04-07 03:08:08] no_improvement epoch=12 bad_epochs=1/6
+[2026-04-07 03:08:10] train_step epoch=13/40 step=1/199 global_step=2389 loss=0.58685 running_loss=0.58685 lr=0.0000335 step_time=0.14s epoch_eta=242.2s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:08:21] train_step epoch=13/40 step=100/199 global_step=2488 loss=0.48917 running_loss=0.54428 lr=0.0000329 step_time=0.11s epoch_eta=12.8s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:08:32] train_step epoch=13/40 step=199/199 global_step=2587 loss=0.79530 running_loss=0.54106 lr=0.0000323 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:08:33] epoch_end epoch=13/40 train_loss=0.5411 val_loss=0.8173 building_iou=0.6322 platform_iou=0.5771 aguada_iou=0.2507 mean_iou=0.4867 epoch_time=24.9s elapsed=5.9m lr_end=0.0000323
+[2026-04-07 03:08:33] no_improvement epoch=13 bad_epochs=2/6
+[2026-04-07 03:08:35] train_step epoch=14/40 step=1/199 global_step=2588 loss=0.58406 running_loss=0.58406 lr=0.0000323 step_time=0.13s epoch_eta=261.1s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:08:46] train_step epoch=14/40 step=100/199 global_step=2687 loss=0.46505 running_loss=0.54121 lr=0.0000316 step_time=0.11s epoch_eta=12.7s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:08:56] train_step epoch=14/40 step=199/199 global_step=2786 loss=0.51394 running_loss=0.54517 lr=0.0000309 step_time=0.07s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:08:58] epoch_end epoch=14/40 train_loss=0.5452 val_loss=0.9885 building_iou=0.6530 platform_iou=0.6245 aguada_iou=0.1202 mean_iou=0.4659 epoch_time=24.8s elapsed=6.3m lr_end=0.0000309
+[2026-04-07 03:08:58] no_improvement epoch=14 bad_epochs=3/6
+[2026-04-07 03:08:59] train_step epoch=15/40 step=1/199 global_step=2787 loss=0.48773 running_loss=0.48773 lr=0.0000309 step_time=0.18s epoch_eta=206.4s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:09:11] train_step epoch=15/40 step=100/199 global_step=2886 loss=0.45349 running_loss=0.52184 lr=0.0000302 step_time=0.11s epoch_eta=12.9s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:09:21] train_step epoch=15/40 step=199/199 global_step=2985 loss=0.64155 running_loss=0.52307 lr=0.0000295 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:09:23] epoch_end epoch=15/40 train_loss=0.5231 val_loss=1.0279 building_iou=0.6075 platform_iou=0.6176 aguada_iou=0.2047 mean_iou=0.4766 epoch_time=24.8s elapsed=6.7m lr_end=0.0000295
+[2026-04-07 03:09:23] no_improvement epoch=15 bad_epochs=4/6
+[2026-04-07 03:09:24] train_step epoch=16/40 step=1/199 global_step=2986 loss=0.29846 running_loss=0.29846 lr=0.0000295 step_time=0.16s epoch_eta=177.0s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:09:36] train_step epoch=16/40 step=100/199 global_step=3085 loss=0.49640 running_loss=0.51601 lr=0.0000288 step_time=0.11s epoch_eta=12.6s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:09:46] train_step epoch=16/40 step=199/199 global_step=3184 loss=1.10917 running_loss=0.52051 lr=0.0000280 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:09:48] epoch_end epoch=16/40 train_loss=0.5205 val_loss=1.1967 building_iou=0.6577 platform_iou=0.6019 aguada_iou=0.1324 mean_iou=0.4640 epoch_time=25.0s elapsed=7.1m lr_end=0.0000280
+[2026-04-07 03:09:48] no_improvement epoch=16 bad_epochs=5/6
+[2026-04-07 03:09:49] train_step epoch=17/40 step=1/199 global_step=3185 loss=0.61103 running_loss=0.61103 lr=0.0000280 step_time=0.14s epoch_eta=274.9s alloc=1.00GB reserve=8.68GB max_alloc=7.30GB
+[2026-04-07 03:10:01] train_step epoch=17/40 step=100/199 global_step=3284 loss=0.46975 running_loss=0.50520 lr=0.0000273 step_time=0.10s epoch_eta=12.6s alloc=1.00GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:10:11] train_step epoch=17/40 step=199/199 global_step=3383 loss=0.54490 running_loss=0.51015 lr=0.0000265 step_time=0.06s epoch_eta=0.0s alloc=0.97GB reserve=8.68GB max_alloc=7.31GB
+[2026-04-07 03:10:12] epoch_end epoch=17/40 train_loss=0.5101 val_loss=1.0074 building_iou=0.6492 platform_iou=0.6056 aguada_iou=0.2066 mean_iou=0.4871 epoch_time=24.6s elapsed=7.5m lr_end=0.0000265
+[2026-04-07 03:10:12] no_improvement epoch=17 bad_epochs=6/6
+[2026-04-07 03:10:12] early_stopping_epoch=17
+[2026-04-07 03:10:13] best_checkpoint epoch=11 val_loss=0.7490 building_iou=0.6285 platform_iou=0.6299 aguada_iou=0.3850 mean_iou=0.5478
+[2026-04-07 03:10:16] final_test_metrics={"loss": 0.7643646404011272, "building_iou": 0.6191860836920506, "platform_iou": 0.6800595553529528, "aguada_iou": 0.608096320988106, "mean_iou": 0.6357806533443698}

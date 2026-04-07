@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+data_archives/
+
+outputs/*/best_model.pt
+outputs/*/visualization/
+outputs/*/debug_best/
+outputs/inspect_tile_*.png

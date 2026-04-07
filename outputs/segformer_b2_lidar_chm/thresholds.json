@@ -1,0 +1,44 @@
+{
+  "model_type": "segformer",
+  "model_name": "nvidia/segformer-b2-finetuned-ade-512-512",
+  "building": 0.9300000000000004,
+  "platform": 0.9300000000000004,
+  "aguada": 0.6700000000000003,
+  "val_iou_at_best_threshold": {
+    "building": 0.7129128864620443,
+    "platform": 0.6383129744085978,
+    "aguada": 0.20990332618319224
+  },
+  "search_details": {
+    "building": {
+      "coarse_best_threshold": 0.9000000000000002,
+      "coarse_best_iou": 0.7113485675984211,
+      "fine_search_range": [
+        0.82,
+        0.95
+      ],
+      "fine_best_threshold": 0.9300000000000004,
+      "fine_best_iou": 0.7129128864620443
+    },
+    "platform": {
+      "coarse_best_threshold": 0.9000000000000002,
+      "coarse_best_iou": 0.6357947531105753,
+      "fine_search_range": [
+        0.82,
+        0.95
+      ],
+      "fine_best_threshold": 0.9300000000000004,
+      "fine_best_iou": 0.6383129744085978
+    },
+    "aguada": {
+      "coarse_best_threshold": 0.6500000000000001,
+      "coarse_best_iou": 0.20978995376678958,
+      "fine_search_range": [
+        0.57,
+        0.73
+      ],
+      "fine_best_threshold": 0.6700000000000003,
+      "fine_best_iou": 0.20990332618319224
+    }
+  }
+}
